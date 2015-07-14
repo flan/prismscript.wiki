@@ -3,7 +3,7 @@ The `lang` namespace is home to language functions that do not belong to a speci
 
 # Provides #
 ## Subnamespaces ##
-  * [string](stdlib_lang_string.md)
+  * [string](stdlib_lang_string)
 
 ## Functions ##
 ### `build_range(stop, start=0, step=1)` ###
