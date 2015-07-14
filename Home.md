@@ -13,7 +13,7 @@ It also ships with a fairly rich (and easy to extend) standard library, which yo
 It is entirely based on coroutines, not subroutines, allowing for a great deal of flexibility in applications that perform complex tasks in discrete chunks: single-threaded/thread-pooled progress-based scheduling is useful in more cases than you might expect.
 
 ## Sample ##
-**Note:** for full details, please check the [wiki](https://code.google.com/p/prismscript/w/list).
+**Note:** for full details, please see [[usage]]
 
 ### Prismscript ###
 ```
