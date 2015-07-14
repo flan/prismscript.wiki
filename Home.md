@@ -1,7 +1,7 @@
 Prismscript is an I/O-control-centric language intended to simplify the process of decoupling instructions and application logic from processing machinery.
 
 # History #
-Originally, Prismscript was devised to allow for scene-scripting in the [Summer Prisms](https://code.google.com/p/summer-prisms/) visual novel project, to provide a safe sandboxed context that would enable scenario-writers to create rich experiences without exposing the client's system to the usual degree of risk associated with executing untrusted code. Since then, the language has found applications in commercial contexts, too, as a means of powering procedural behaviour-flows.
+Originally, Prismscript was devised to allow for scene-scripting in the now-defunct Summer Prisms visual novel project, to provide a safe sandboxed context that would enable scenario-writers to create rich experiences without exposing the client's system to the usual degree of risk associated with executing untrusted code. Since then, the language has found applications in commercial contexts, too, as a means of powering procedural behaviour-flows.
 
 The evolution of the language is documented on [uguu.ca](http://uguu.ca/tag/prismscript/).
 
