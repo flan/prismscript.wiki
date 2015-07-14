@@ -2,8 +2,6 @@
 The `lang` namespace is home to language functions that do not belong to a specific domain, like [math](stdlib_math.md).
 
 # Provides #
-## Subnamespaces ##
-  * [string](stdlib_lang_string)
 
 ## Functions ##
 ### `build_range(stop, start=0, step=1)` ###
