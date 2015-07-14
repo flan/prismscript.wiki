@@ -5,5 +5,5 @@ This library is not guaranteed to be available to all scripts, since its inclusi
 
 # Provides #
 ## Subnamespaces ##
-  * [lang](stdlib_lang.md)
-  * [math](stdlib_math.md)
+  * [lang](stdlib_lang)
+  * [math](stdlib_math)
