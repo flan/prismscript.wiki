@@ -54,7 +54,7 @@ except prismscript_interpreter.StatementReturn as e:
 This code defined a node and a function, then executed each one. That's pretty much all there is to using the interpreter in practise.
 
 ## Exceptions ##
-Prismscript exposes a few important exceptions, documented here.
+Prismscript exposes some important exceptions, documented here.
 
   * `Error(Exception)`: Every error Prismscript raises is an instance of this.
   * `ExecutionError(Error)`: Raised when Prismscript is evaluating a statement. It exposes the useful attributes `location_path`, which can be used to determine where the statement resides in a script, and `base_exception`, which is the external exception encountered, like a `KeyError` from Python; if `None`, the implication is that the exception originated within Prismscript and is likely syntax-related.
