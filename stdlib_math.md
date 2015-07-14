@@ -3,9 +3,9 @@ The `math` namespace provides math-specific functions, for computation-oriented 
 
 # Provides #
 ## Subnamespaces ##
-  * [bitwise](stdlib_math_bitwise.md)
-  * [random](stdlib_math_random.md)
-  * [trig](stdlib_math_trig.md)
+  * [bitwise](stdlib_math_bitwise)
+  * [random](stdlib_math_random)
+  * [trig](stdlib_math_trig)
 
 ## Functions ##
 ### `get_e()` ###
